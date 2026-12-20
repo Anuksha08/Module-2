@@ -17,6 +17,22 @@ To write a Python program that checks whether a given number is a **palindrome**
 
 ## 🧾 Program
 Add code Here
+```
+num = int(input("Enter a number: "))
+temp = num
+rev = 0
+
+while temp > 0:
+    rev = (10 * rev) + temp % 10
+    temp = temp // 10
+
+if rev == num:
+    print(num, "is a palindrome")
+else:
+    print(num, "is not a palindrome")
+```
 ## Output
+<img width="1237" height="848" alt="image" src="https://github.com/user-attachments/assets/a79f87c2-6629-4e10-93b3-8a1c41aa16d6" />
 
 ## Result
+The code is executed Successfully!!
